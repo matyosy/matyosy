@@ -1,28 +1,26 @@
-# Yoshitaka M. — Japanese Localization QA Specialist
+# Yoshitaka M.
 
-Native Japanese Reviewer
+I help teams improve Japanese interfaces, test Android apps on real devices, and check data quality with Python. As a native Japanese speaker, I review UI text in context and check what users actually see and can do.
 
-Japanese Localization QA | AI Translation Review | UX Copy Check
-## Focus Areas
-- Japanese Localization QA
-- AI Translation Review
-- UI Text Review
-- UX Copy Improvement
-- Terminology Consistency
-- Context Validation
+## Selected work
 
-## Portfolio
-🔗 [Japanese Localization QA Case Studies](https://matyosy.github.io/japanese-localization-qa-case-studies/)<br>
-🔗 [Japanese Localization QA Portfolio](https://matyosy.github.io/localization-qa-portfolio/)<br>
-📄 [English-to-Japanese AI Translation Review Sample](https://matyosy.github.io/matyosy/ai-translation-review-sample.pdf)
+### Japanese & English UI Repair
 
-## Skills
-- Localization QA / MTPE
-- Japanese UX writing
-- SaaS UI text review
-- Markdown / GitHub workflow
+Button labels were cut off on a form when the screen was narrow. I adjusted the CSS and checked the form in both Japanese and English to make sure the full labels stayed readable. [View the UI repair project](https://github.com/matyosy/japanese-english-ui-repair)
 
-## Current Focus
-Improving Japanese user experiences through
-localization QA, AI translation review,
-and UX copy improvement.
+### Android Auto-Answer Phone Prototype
+
+I wanted someone to be able to take a call from one designated number without touching the phone. I defined how incoming calls should behave and adapted the open-source Fossify Phone app with AI assistance. On an A101FC running Android 14, I verified that a call from the registered number connected on speakerphone with two-way audio, while a call from another number rang for manual answer. [Read the case study on Upwork](https://www.upwork.com/freelancers/~016555f5b6120c90fa?p=2128318907210059776)
+
+### Japanese Localization QA
+
+A translation can sound natural and still lead users to expect the wrong thing. My case studies include a Japanese settings label in Obsidian. I explain what the label suggests, what the setting controls, and why I recommend different wording. [Read the localization case studies](https://matyosy.github.io/japanese-localization-qa-case-studies/)
+
+### Geospatial Data QA with Python
+
+I used GeoPandas to join records by location and check the resulting data. The project shows how I approach both the data processing and the checks needed to interpret its output. [View the GeoPandas case study](https://github.com/matyosy/geopandas-case-study)
+
+## More Japanese review samples
+
+- [Japanese UI text reviews with before-and-after examples](https://matyosy.github.io/localization-qa-portfolio/)
+- [English-to-Japanese AI translation review sample (PDF)](https://matyosy.github.io/matyosy/ai-translation-review-sample.pdf)
