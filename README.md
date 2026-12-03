@@ -6,7 +6,7 @@ I help teams improve Japanese interfaces, test Android apps on real devices, and
 
 ### Japanese & English UI Repair
 
-Button labels were cut off on a form when the screen was narrow. I adjusted the CSS and checked the form in both Japanese and English to make sure the full labels stayed readable. [View the UI repair project](https://github.com/matyosy/japanese-english-ui-repair)
+Button labels were cut off on a form when the screen was narrow. I adjusted the CSS and checked the form in both Japanese and English to make sure the full labels stayed readable. [View the case study](https://matyosy.github.io/japanese-english-ui-repair/) · [View the repository](https://github.com/matyosy/japanese-english-ui-repair)
 
 ### Android Auto-Answer Phone Prototype
 
@@ -18,7 +18,7 @@ A translation can sound natural and still lead users to expect the wrong thing. 
 
 ### Geospatial Data QA with Python
 
-I used [GeoPandas](https://geopandas.org/) to join records by location and check the resulting data. The project shows how I approach both the data processing and the checks needed to interpret its output. [View the GeoPandas case study](https://github.com/matyosy/geopandas-case-study)
+I used [GeoPandas](https://geopandas.org/) to join records by location and check the resulting data. The project shows how I approach both the data processing and the checks needed to interpret its output. [View the case study](https://matyosy.github.io/geopandas-case-study/) · [View the repository](https://github.com/matyosy/geopandas-case-study)
 
 ## More Japanese review samples
 
